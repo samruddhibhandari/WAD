@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="box">
+  <h2>Register</h2>
+  <form id="f">
+    <label>First Name</label>
+    <input id="fn" placeholder="Min 6 alphabets">
+    <span id="e1" class="err">Min 6 alphabets only</span>
+
+    <label>Last Name</label>
+    <input id="ln" placeholder="Required">
+    <span id="e2" class="err">Cannot be empty</span>
+
+    <label>Email</label>
+    <input id="em" placeholder="name@domain.com">
+    <span id="e3" class="err">Enter valid email</span>
+
+    <label>Password</label>
+    <input type="password" id="pw" placeholder="Min 6 characters">
+    <span id="e4" class="err">Min 6 characters</span>
+
+    <label>Mobile</label>
+    <input id="mb" placeholder="10 digits only">
+    <span id="e5" class="err">Enter 10 digit number</span>
+
+    <label>Address</label>
+    <textarea id="ad" rows="3" placeholder="Required"></textarea>
+    <span id="e6" class="err">Cannot be empty</span>
+
+    <button type="submit">Register</button>
+  </form>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
